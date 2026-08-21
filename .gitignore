@@ -81,3 +81,7 @@ infra/.venv/
 # Session files
 claude.session
 opencode.session
+.claude
+.codex
+.cursor
+.opencode
